@@ -20,7 +20,7 @@ nav button.on{background:#ffd54a;color:#1e3d2a;border-color:#ffd54a;font-weight:
 <h1>Datenschutzerklärung</h1><small>Stand: 27.12.2026 · gilt für die App „Kartenspiele“ (Android und Web-Version)</small>
 
 <h2>1. Verantwortlicher</h2>
-<div class="box">Alexander Trotte<br>Wurstmacherweg 40a<br>13158 Berlin<br>Deutschland<br>E-Mail: <a href="mailto:tc.tennisconnect@gmail.com">tc.tennisconnect@gmail.com</a></div>
+<p>Verantwortlich ist der im <a href="#impressum">Impressum</a> unten genannte Anbieter.</p>
 
 <h2>2. Kurz gesagt</h2>
 <p>Die App braucht kein Konto und sendet keine Spieldaten an uns. Spielstände, Einstellungen und Statistiken werden nur auf deinem Gerät gespeichert. In der Android-Version wird Werbung von Google AdMob angezeigt. Dafür werden Daten an Google übertragen, wenn du einwilligst.</p>
@@ -44,15 +44,15 @@ nav button.on{background:#ffd54a;color:#1e3d2a;border-color:#ffd54a;font-weight:
 <h2>8. Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, eine Einwilligung jederzeit zu widerrufen. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, z. B. bei der Berliner Beauftragten für Datenschutz und Informationsfreiheit. Schreib uns dafür einfach an die oben genannte E-Mail.</p>
 
-<h1 style="margin-top:40px">Impressum</h1>
-<div class="box">Angaben gemäß § 5 DDG<br><br>Alexander Trotte<br>Wurstmacherweg 40a<br>13158 Berlin<br>Deutschland<br>E-Mail: <a href="mailto:tc.tennisconnect@gmail.com">tc.tennisconnect@gmail.com</a></div>
+<h2 id="impressum" style="margin-top:40px">Impressum</h2>
+<p>Angaben gemäß § 5 DDG<br><br>Alexander Trotte<br>Wurstmacherweg 40a<br>13158 Berlin<br>Deutschland<br>E-Mail: <a href="mailto:tc.tennisconnect@gmail.com">tc.tennisconnect@gmail.com</a></p>
 </div>
 
 <div class="en">
 <h1>Privacy Policy</h1><small>Last updated: 27 Dec 2026 · applies to the “Card Games” app (Android and web version)</small>
 
 <h2>1. Controller</h2>
-<div class="box">Alexander Trotte<br>Wurstmacherweg 40a<br>13158 Berlin<br>Deutschland<br>Email: <a href="mailto:tc.tennisconnect@gmail.com">tc.tennisconnect@gmail.com</a></div>
+<p>The controller is the provider named in the <a href="#impressum-en">legal notice</a> below.</p>
 
 <h2>2. In short</h2>
 <p>The app needs no account and sends no game data to us. Saved games, settings and statistics are stored only on your device. The Android version shows ads from Google AdMob, which transfers data to Google if you consent.</p>
@@ -76,13 +76,13 @@ nav button.on{background:#ffd54a;color:#1e3d2a;border-color:#ffd54a;font-weight:
 <h2>8. Your rights</h2>
 <p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection, and to withdraw consent at any time. You may also lodge a complaint with a data protection supervisory authority. Just contact us at the email above.</p>
 
-<h1 style="margin-top:40px">Legal notice (Impressum)</h1>
-<div class="box">Information pursuant to § 5 DDG<br><br>Alexander Trotte<br>Wurstmacherweg 40a<br>13158 Berlin<br>Deutschland<br>Email: <a href="mailto:tc.tennisconnect@gmail.com">tc.tennisconnect@gmail.com</a></div>
+<h2 id="impressum-en" style="margin-top:40px">Legal notice (Impressum)</h2>
+<p>Information pursuant to § 5 DDG<br><br>Alexander Trotte<br>Wurstmacherweg 40a<br>13158 Berlin<br>Deutschland<br>Email: <a href="mailto:tc.tennisconnect@gmail.com">tc.tennisconnect@gmail.com</a></p>
 </div>
 </main>
 <script>
 const set=l=>{document.body.classList.toggle('en',l==='en');document.documentElement.lang=l;document.getElementById('bDe').classList.toggle('on',l==='de');document.getElementById('bEn').classList.toggle('on',l==='en');};
 document.getElementById('bDe').onclick=()=>set('de');document.getElementById('bEn').onclick=()=>set('en');
-if(/#en$/.test(location.hash)||!/^de/i.test(navigator.language||'de'))set('en');
+if(/#en$|#impressum-en$/.test(location.hash)||!/^de/i.test(navigator.language||'de'))set('en');
 </script>
 </body></html>
