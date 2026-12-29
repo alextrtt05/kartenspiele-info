@@ -47,6 +47,13 @@ details[open] summary{margin-bottom:4px}
 <h2>8. Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, eine Einwilligung jederzeit zu widerrufen. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, z. B. bei der Berliner Beauftragten für Datenschutz und Informationsfreiheit. Schreib uns dafür einfach an die oben genannte E-Mail.</p>
 
+<h2 id="nutzungsbedingungen" style="margin-top:40px">Nutzungsbedingungen</h2>
+<p>1. Die App „Kartenspiele“ ist kostenlos. Sie dient nur der Unterhaltung. Es wird nicht um echtes Geld gespielt; Chips und Punkte haben keinen Geldwert und können weder gekauft noch ausgezahlt werden.</p>
+<p>2. Die App kann Werbung enthalten. Für manche Zusatzfunktionen (z. B. zusätzliches Zurücknehmen von Zügen) kann man freiwillig eine Werbung ansehen.</p>
+<p>3. Du darfst die App nur für private Zwecke nutzen. Es ist nicht erlaubt, die App zu verändern, zu kopieren oder weiterzuverkaufen.</p>
+<p>4. Spielstände, Statistiken und Erfolge werden nur auf deinem Gerät gespeichert. Beim Löschen der App oder der App-Daten gehen sie verloren.</p>
+<p>5. Die App wird ohne Gewähr bereitgestellt. Es besteht kein Anspruch auf eine bestimmte Verfügbarkeit oder auf bestimmte Funktionen. Die Haftung für Vorsatz und grobe Fahrlässigkeit sowie bei Verletzung von Leben, Körper oder Gesundheit bleibt unberührt.</p>
+<p>6. Diese Bedingungen können geändert werden; es gilt die jeweils hier veröffentlichte Fassung. Es gilt deutsches Recht.</p>
 <h2 id="impressum" style="margin-top:40px">Impressum</h2>
 <div>Angaben gemäß § 5 DDG<br><br>Alexander Trotte<br><details><summary>Anschrift anzeigen</summary>Wurstmacherweg 40a<br>13158 Berlin<br>Deutschland</details><br>E-Mail: <a href="mailto:atelier.digitalwebstudio.apps@gmail.com">atelier.digitalwebstudio.apps@gmail.com</a></div>
 </div>
@@ -79,6 +86,13 @@ details[open] summary{margin-bottom:4px}
 <h2>8. Your rights</h2>
 <p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection, and to withdraw consent at any time. You may also lodge a complaint with a data protection supervisory authority. Just contact us at the email above.</p>
 
+<h2 id="terms" style="margin-top:40px">Terms of use</h2>
+<p>1. The app “Kartenspiele” is free of charge and for entertainment only. No real money is involved; chips and points have no monetary value and cannot be bought or paid out.</p>
+<p>2. The app may contain ads. Some extra features (e.g. additional undos) can be unlocked by voluntarily watching an ad.</p>
+<p>3. You may use the app for private purposes only. You may not modify, copy or resell it.</p>
+<p>4. Game progress, statistics and achievements are stored only on your device and are lost if you delete the app or its data.</p>
+<p>5. The app is provided “as is”, without any guarantee of availability or specific features. Liability for intent and gross negligence and for injury to life, body or health remains unaffected.</p>
+<p>6. These terms may change; the version published here applies. German law applies.</p>
 <h2 id="impressum-en" style="margin-top:40px">Legal notice (Impressum)</h2>
 <div>Information pursuant to § 5 DDG<br><br>Alexander Trotte<br><details><summary>Show address</summary>Wurstmacherweg 40a<br>13158 Berlin<br>Deutschland</details><br>Email: <a href="mailto:atelier.digitalwebstudio.apps@gmail.com">atelier.digitalwebstudio.apps@gmail.com</a></div>
 </div>
@@ -86,6 +100,6 @@ details[open] summary{margin-bottom:4px}
 <script>
 const set=l=>{document.body.classList.toggle('en',l==='en');document.documentElement.lang=l;document.getElementById('bDe').classList.toggle('on',l==='de');document.getElementById('bEn').classList.toggle('on',l==='en');};
 document.getElementById('bDe').onclick=()=>set('de');document.getElementById('bEn').onclick=()=>set('en');
-if(/#en$|#impressum-en$/.test(location.hash)||!/^de/i.test(navigator.language||'de'))set('en');
+if(/#en$|#impressum-en$|#terms$/.test(location.hash)||!/^de/i.test(navigator.language||'de'))set('en');
 </script>
 </body></html>
